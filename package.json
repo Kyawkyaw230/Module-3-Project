@@ -1,0 +1,17 @@
+{
+  "name": "module-3-project",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "m3-project/Frontend",
+    "m3-project/Backend"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=m3-project-frontend",
+    "dev:frontend": "npm run dev --workspace=m3-project-frontend",
+    "dev:backend": "npm run dev --workspace=server",
+    "start:backend": "npm run start --workspace=server",
+    "build": "npm run build --workspace=m3-project-frontend",
+    "lint": "npm run lint --workspace=m3-project-frontend"
+  }
+}

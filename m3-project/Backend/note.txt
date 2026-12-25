@@ -1,0 +1,24 @@
+npm init -y
+npm install express -> node_modules and package-lock.json
+npm install nodemon (nodejs, express, mongodb)
+npm install mongose(connected to mongodb)
+npm install dotenv
+schemas -> model -> အစစလုံးအကြီးနဲ့ရေး
+controllers -> view -> အစကိုအသေး
+routes -> url 
+
+SCR-.nodejs
+Schema  new mongose.Schema()
+
+C -> .create()
+R (all) ->find()
+R (Single) ->.findByID()
+U (update) -> findByIdAndUpdate
+D (delete) -> findByIdAndDelete
+
+listen -> port ဖြစ်ကြောင်း
+user -> url 
+
+
+regex = case sensitive pyi pay
+options = keyword po kway char pay
